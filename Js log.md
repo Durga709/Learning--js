@@ -15,5 +15,5 @@
 let myName = "Durga";
 const birthYear = 2007;
 
-console.log("Hello, my name is", myName);
-console.log("I was born in", birthYear);
+console.log("Hello, my name is", Durga);
+console.log("I was born in", 2007);
